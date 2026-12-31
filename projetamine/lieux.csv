@@ -1,0 +1,23 @@
+id,nom,adresse,arrondissement,type_piano,marque,modele,longueur_cm,prix_semaine,prix_weekend,horaires,reservation,acces,contact,fiabilite,source
+1,Médiathèque musicale de Paris,,1,droit,,,,0,0,mar-sam 12h-14h,conseillée,inscription bibliothèque,,bonne,https://bibliotheques.paris.fr/qui-va-piano-va-a-la-bibliotheque.aspx
+2,Piano Académie Richelieu,1 rue de Richelieu 75001,1,droit,,,,15,15,lun mar jeu ven 12h-13h et 17h-20h ; mer 11h-20h,en ligne,ouvert,piano-academie.com,bonne,https://piano-academie.com/en/reservation-of-a-rehearsal-studio-in-paris-2/
+3,BnF Richelieu - studio de musique,5 rue Vivienne 75002,2,queue,,quart de queue,,0,0,lun 14h-18h ; mar-ven 10h-18h ; sam 10h-17h,obligatoire,Pass recherche,01 53 79 88 62,à confirmer,https://www.bnf.fr/fr/le-studio-de-musique
+4,Cité des arts - Studio 4,18 rue de l'Hôtel de Ville 75004 (à confirmer),4,droit,Steinway,2008,,20.81,20.81,tous les jours 10h-minuit,en ligne après inscription,inscription,espaces@citedesartsparis.fr,bonne,https://www.citeinternationaledesarts.fr/?p=20632
+5,Cité des arts - Palier 2,18 rue de l'Hôtel de Ville 75004 (à confirmer),4,droit,Pleyel,1967,,12.26,12.26,tous les jours 10h-22h,en ligne après inscription,inscription,espaces@citedesartsparis.fr,bonne,https://www.citeinternationaledesarts.fr/?p=20632
+6,Cité des arts - Studio 3,18 rue de l'Hôtel de Ville 75004 (à confirmer),4,queue,Schimmel,quart de queue 1985,,33.99,33.99,tous les jours 10h-minuit,en ligne après inscription,inscription,espaces@citedesartsparis.fr,bonne,https://www.citeinternationaledesarts.fr/?p=20632
+7,Bibliothèque André Malraux,,6,droit,,,,0,,jeu 16h45-18h45,conseillée,inscription bibliothèque,,bonne,https://bibliotheques.paris.fr/qui-va-piano-va-a-la-bibliotheque.aspx
+8,Steinway & Sons Paris,230 bd Saint-Germain 75007,7,inconnu,Steinway,,,25,25,mar-sam 11h-19h,par téléphone,ouvert,01 45 48 01 44,à confirmer,https://eu.steinway.com/fr/revendeur/steinway-paris/points-de-vente/
+9,Octave & Arpège,4 rue de Saint-Pétersbourg 75008,8,droit,,,,12,12,,en ligne,ouvert,izyshow.com,bonne,https://lesite.izyshow.com/fr/listings/2084377
+10,Bibliothèque Louise Walser-Gaillard,,9,droit,,,,0,,,obligatoire,inscription bibliothèque,,bonne,https://bibliotheques.paris.fr/qui-va-piano-va-a-la-bibliotheque.aspx
+11,La Conciergerie Piano Studio,11 bd Marguerite de Rochechouart 75009,9,queue,Yamaha,C1,161,12,15,tous les jours 8h-21h,en ligne,ouvert,06 84 49 90 16,bonne,https://www.laconciergeriepianostudio.com/
+12,Studio Harmonie 24,24 rue Laferrière 75009,9,queue,Yamaha,G3 (1975),186,10,10,24h/24,en ligne,ouvert,studioharmonie24.fr/contact,bonne,https://studioharmonie24.fr/
+13,Médiathèque Jean-Pierre Melville,,13,numérique,Kawai et Roland,,,0,0,,sans,inscription bibliothèque,,bonne,https://bibliotheques.paris.fr/qui-va-piano-va-a-la-bibliotheque.aspx
+14,Cité universitaire - Grand Studio,27M bd Jourdan 75014,14,queue,,,,,,lun-ven 10h-22h ; sam-dim 11h-19h,en ligne après inscription,inscription,01 58 40 83 14,à confirmer,https://www.quickstudio.com/en/studios/studios-musique
+15,Médiathèque Marguerite Yourcenar,,15,numérique,Kawai,KDP-90,,0,0,,sans,inscription bibliothèque,,bonne,https://bibliotheques.paris.fr/qui-va-piano-va-a-la-bibliotheque.aspx
+16,Piano Académie Scheffer,2 bis rue Scheffer 75016,16,droit,,,,15,15,lun mar jeu ven 12h-13h et 17h-20h ; mer 11h-20h,en ligne,ouvert,piano-academie.com,bonne,https://piano-academie.com/en/reservation-of-a-rehearsal-studio-in-paris-2/
+17,L'Accord Parfait,47 rue Ramey 75018,18,queue,Yamaha,C5,200,16,22,tous les jours 8h-19h,en ligne,ouvert,studiolaccordparfait.com,bonne,https://studiolaccordparfait.com/laccordparfait/
+18,Studio Cavallotti,4 rue Cavallotti 75018,18,queue,Yamaha,C3,186,10,10,tous les jours 9h-22h,en ligne,ouvert,06 07 91 87 52,bonne,https://studiolaccordparfait.com/studio-cavalotti/
+19,Studio Pers,47 rue Ramey 75018,18,queue,Yamaha,G1,161,10,10,tous les jours 8h-19h,en ligne,ouvert,studiolaccordparfait.com,bonne,https://studiolaccordparfait.com/studio-ramey/
+20,Studio rue des Poissonniers,rue des Poissonniers 75018,18,queue,Yamaha,quart de queue,,18,18,tous les jours 8h-22h,en ligne,ouvert,izyshow.com,bonne,https://lesite.izyshow.com/fr/listings/2067240-bel-espace-avec-piano-a-queue-paris-18
+21,Médiathèque Marguerite Duras - auditorium,,20,queue,Yamaha,quart de queue,,0,,mar et jeu 13h-14h30,par e-mail,inscription bibliothèque,,bonne,https://bibliotheques.paris.fr/qui-va-piano-va-a-la-bibliotheque.aspx
+22,Studios 7ème Ciel,22 rue Benjamin Raspail 92240 Malakoff,92,queue,Yamaha,C7,227,18,,,en ligne,ouvert,studios7emeciel.com,bonne,https://www.spectable.com/nouveaux-studios-7eme-ciel-repetition-enregistrement-cd/815429

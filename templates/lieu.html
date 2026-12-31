@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}{{ lieu.nom }} - Piano Findr{% endblock %}
+
+{% block content %}
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{{ url_for('index') }}">Recherche</a></li>
+        <li class="breadcrumb-item active" aria-current="page">{{ lieu.nom }}</li>
+    </ol>
+</nav>
+
+<article class="card border-0 shadow-sm">
+    <div class="card-body p-4">
+        <h1 class="h2">{{ lieu.nom }}</h1>
+        <p class="text-secondary">{{ lieu.adresse or "Adresse à demander" }}</p>
+
+        <dl class="row">
+            <dt class="col-sm-3">Piano</dt>
+            <dd class="col-sm-9">{{ lieu.type_piano|capitalize }}{% if lieu.marque %}, {{ lieu.marque }}{% endif %}{% if lieu.modele %} {{ lieu.modele }}{% endif %}{% if lieu.longueur_cm %}, {{ lieu.longueur_cm|int }} cm{% endif %}</dd>
+
+            <dt class="col-sm-3">Prix</dt>
+            <dd class="col-sm-9">
+                {% if lieu.prix_semaine is none %}À demander{% elif lieu.prix_semaine == 0 %}Gratuit{% else %}{{ lieu.prix_semaine }} € / h en semaine{% endif %}
+                {% if lieu.prix_weekend is not none %} · {{ lieu.prix_weekend }} € / h le weekend{% endif %}
+            </dd>
+
+            <dt class="col-sm-3">Horaires</dt>
+            <dd class="col-sm-9">{{ lieu.horaires or "À demander" }}</dd>
+
+            <dt class="col-sm-3">Réservation</dt>
+            <dd class="col-sm-9">{{ lieu.reservation or "À demander" }}</dd>
+
+            <dt class="col-sm-3">Accès</dt>
+            <dd class="col-sm-9">{{ lieu.acces or "À demander" }}</dd>
+
+            <dt class="col-sm-3">Contact</dt>
+            <dd class="col-sm-9">{{ lieu.contact or "À demander" }}</dd>
+
+            <dt class="col-sm-3">Fiabilité</dt>
+            <dd class="col-sm-9">{{ lieu.fiabilite or "À confirmer" }}</dd>
+        </dl>
+
+        {% if lieu.source %}
+        <a class="btn btn-primary" href="{{ lieu.source }}" target="_blank" rel="noopener">Visiter la source</a>
+        {% endif %}
+    </div>
+</article>
+{% endblock %}

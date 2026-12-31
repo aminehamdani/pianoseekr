@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block title %}Trouver un piano - Piano Findr{% endblock %}
+
+{% block content %}
+<section class="hero rounded-4 p-4 p-md-5 mb-4">
+    <p class="text-uppercase fw-semibold text-primary mb-2">Votre prochain piano à Paris</p>
+    <h1 class="display-5 fw-bold">Trouve ton piano</h1>
+    <p class="lead mb-0">Indiquez votre budget, votre arrondissement et le morceau travaillé.</p>
+</section>
+
+<div class="card border-0 shadow-sm mb-4">
+    <div class="card-body p-4">
+        <form method="post" class="row g-3">
+            <div class="col-md-3">
+                <label for="budget" class="form-label">Budget (€ / heure)</label>
+                <input id="budget" name="budget" type="number" min="0" step="0.01"
+                       class="form-control" value="{{ budget }}" placeholder="20" required>
+            </div>
+            <div class="col-md-3">
+                <label for="district" class="form-label">Arrondissement</label>
+                <select id="district" name="district" class="form-select" required>
+                    <option value="">Choisir...</option>
+                    {% for district in districts %}
+                    <option value="{{ district.arrondissement }}"
+                            {% if selected_district == district.arrondissement %}selected{% endif %}>
+                        {% if district.arrondissement == "92" %}92 - Hauts-de-Seine{% else %}Paris {{ district.arrondissement }}e{% endif %}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label for="piece" class="form-label">Morceau</label>
+                <select id="piece" name="piece" class="form-select" required>
+                    <option value="">Choisir...</option>
+                    {% for piece in pieces %}
+                    <option value="{{ piece.id }}" {% if selected_piece == piece.id|string %}selected{% endif %}>
+                        {{ piece.morceau }}{% if piece.compositeur %} - {{ piece.compositeur }}{% endif %}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label for="tariff" class="form-label">Tarif</label>
+                <select id="tariff" name="tariff" class="form-select">
+                    <option value="semaine" {% if selected_tariff == "semaine" %}selected{% endif %}>Semaine</option>
+                    <option value="weekend" {% if selected_tariff == "weekend" %}selected{% endif %}>Weekend</option>
+                </select>
+            </div>
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary px-4">Voir les meilleurs lieux</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% if error %}
+<div class="alert alert-warning" role="alert">{{ error }}</div>
+{% elif request.method == "POST" %}
+    {% if results %}
+    <h2 class="h4 mb-3">Les 3 lieux les mieux adaptés</h2>
+    <div class="row g-3">
+        {% for result in results %}
+        {% set lieu = result.lieu %}
+        <div class="col-lg-4">
+            <article class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <h3 class="h5 card-title pe-2">{{ lieu.nom }}</h3>
+                        <span class="badge text-bg-primary fs-6">{{ result.score }}/10</span>
+                    </div>
+                    <p class="text-secondary mb-2">
+                        {{ lieu.type_piano|capitalize }}{% if lieu.marque %} · {{ lieu.marque }}{% endif %}
+                        {% if lieu.modele %} {{ lieu.modele }}{% endif %}
+                    </p>
+                    <p class="mb-2">
+                        <strong>{{ "Gratuit" if result.price == 0 else (result.price|string + " € / h") }}</strong>
+                        {% if lieu.arrondissement == "92" %}· Malakoff{% else %}· {{ lieu.arrondissement }}e arrondissement{% endif %}
+                    </p>
+                    <p class="small mb-3">
+                        Piano : {{ result.type_score }}/4 · Taille : {{ result.length_score }}/1
+                        · Prix : {{ result.price_score }}/3 · Proximité : {{ result.proximity_score }}/2
+                    </p>
+                    <a href="{{ url_for('lieu_detail', lieu_id=lieu.id) }}" class="btn btn-outline-primary btn-sm">
+                        Voir la fiche
+                    </a>
+                </div>
+            </article>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="alert alert-light border" role="alert">
+        Aucun lieu ne correspond à ces critères. Essayez un budget plus élevé ou un autre arrondissement.
+    </div>
+    {% endif %}
+{% endif %}
+{% endblock %}

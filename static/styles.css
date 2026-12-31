@@ -1,0 +1,75 @@
+:root {
+    --bs-primary: #5ff888;
+    --bs-primary-rgb: 95, 248, 136;
+}
+
+body {
+    min-height: 100vh;
+    background: #f8f9fb;
+}
+
+.hero {
+    background: linear-gradient(135deg, #effff4, #d9f8e2);
+}
+
+.navbar {
+    border-bottom: 3px solid #5ff888;
+}
+
+.navbar-app-name {
+    color: #fff;
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.22);
+}
+
+.navbar-paris {
+    color: #5ff888;
+}
+
+.btn-primary {
+    --bs-btn-color: #071912;
+    --bs-btn-bg: #5ff888;
+    --bs-btn-border-color: #5ff888;
+    --bs-btn-hover-color: #071912;
+    --bs-btn-hover-bg: #4ee178;
+    --bs-btn-hover-border-color: #4ee178;
+    --bs-btn-focus-shadow-rgb: 95, 248, 136;
+    --bs-btn-active-color: #071912;
+    --bs-btn-active-bg: #43ce70;
+    --bs-btn-active-border-color: #43ce70;
+    font-weight: 700;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #239b4c;
+    --bs-btn-border-color: #5ff888;
+    --bs-btn-hover-color: #071912;
+    --bs-btn-hover-bg: #5ff888;
+    --bs-btn-hover-border-color: #5ff888;
+    --bs-btn-active-color: #071912;
+    --bs-btn-active-bg: #43ce70;
+    --bs-btn-active-border-color: #43ce70;
+    font-weight: 700;
+}
+
+.text-primary {
+    color: #239b4c !important;
+}
+
+.text-bg-primary {
+    background-color: #5ff888 !important;
+    color: #071912 !important;
+}
+
+@media (max-width: 576px) {
+    .navbar-app-name {
+        font-size: 1.15rem;
+    }
+
+    .navbar-brand img {
+        height: 44px;
+    }
+}
